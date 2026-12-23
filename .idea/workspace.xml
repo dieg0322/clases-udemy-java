@@ -5,13 +5,35 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="f8f5f4c8-3071-4576-a1c5-4b8dd51d8de9" name="Changes" comment="ciclo do-while">
+      <change afterPath="$PROJECT_DIR$/.idea/copilot.data.migration.agent.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/copilot.data.migration.ask.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/copilot.data.migration.edit.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/com/udemy/clases/calculos/AdivinaElNumero.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/com/udemy/clases/calculos/CalculosMatematicos.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/com/udemy/clases/calculos/Frecuencia.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/com/udemy/clases/calculos/Notas.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/com/udemy/clases/calculos/NumeroMayor.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/com/udemy/clases/calculos/Pruebas.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/com/udemy/clases/calculos/SumaDeEnteros.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/com/udemy/clases/arreglos/Arreglos.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/com/udemy/clases/arreglos/Arreglos.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/com/udemy/clases/calculos/Login.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/com/udemy/clases/calculos/Login.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/untitled/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/untitled/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/untitled/.idea/encodings.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/untitled/.idea/misc.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/untitled/.idea/vcs.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/untitled/pom.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/untitled/src/main/java/org/example/Main.java" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="CopilotPersistence">
+    <persistenceIdMap>
+      <entry key="_C:/Users/USER/IdeaProjects/clases-udemy-java" value="3NOH4ur6nSrVrasaz2wdK8U7Mfd" />
+    </persistenceIdMap>
   </component>
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
@@ -23,39 +45,69 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="HighlightingSettingsPerFile">
+    <setting file="file://$PROJECT_DIR$/src/com/udemy/clases/calculos/Login.java" root0="SKIP_HIGHLIGHTING" />
+  </component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 0
 }</component>
   <component name="ProjectId" id="34NHsrqk3heeQxyLVErdDssLF5S" />
+  <component name="ProjectSessionTemplates">
+    <option name="panelTemplate">
+      <template>
+        <option name="ensembleEnabled" value="true" />
+        <option name="ensembleTierId" value="balance" />
+        <option name="modeId" value="Ask" />
+        <option name="model">
+          <model>
+            <option name="modelType" value="builtin_id" />
+            <option name="modelValue" value="ensemble" />
+          </model>
+        </option>
+        <option name="targetType" value="BACKGROUND" />
+        <option name="worktreeMode" value="WORKSPACE" />
+      </template>
+    </option>
+    <option name="version" value="1" />
+  </component>
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
+    "Application.AdivinaElNumero.executor": "Run",
     "Application.Adivinanzas.executor": "Run",
     "Application.Arreglos.executor": "Run",
     "Application.CajeroAutomatico.executor": "Run",
     "Application.Calculadora.executor": "Run",
+    "Application.CalculosMatematicos.executor": "Run",
     "Application.CicloDoWhile.executor": "Run",
     "Application.CicloFor.executor": "Run",
     "Application.CicloForNumerosPares.executor": "Run",
     "Application.CicloWhile.executor": "Run",
     "Application.CicloWhileSuma.executor": "Run",
     "Application.DibujarTriangulo.executor": "Debug",
+    "Application.Frecuencia.executor": "Run",
     "Application.Main.executor": "Debug",
+    "Application.Notas.executor": "Run",
+    "Application.NumeroMayor.executor": "Run",
     "Application.NumerosImpares.executor": "Run",
     "Application.NumerosInversos.executor": "Run",
     "Application.NumerosPares.executor": "Run",
     "Application.PalabraBrakeContinue.executor": "Run",
+    "Application.Pruebas.executor": "Run",
     "Application.SistemaEnvios.executor": "Run",
     "Application.SitemaCuentas.executor": "Run",
+    "Application.SumaDeEnteros.executor": "Run",
     "Application.ValidacionPassword.executor": "Run",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
     "RunOnceActivity.git.unshallow": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
     "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "copilot.chat.legacySessionMetadata.migrated": "true",
     "git-widget-placeholder": "main",
     "junie.onboarding.icon.badge.shown": "true",
     "kotlin-language-version-configured": "true",
@@ -82,13 +134,13 @@
       <recent name="com.udemy.clases" />
     </key>
   </component>
-  <component name="RunManager" selected="Application.Arreglos">
-    <configuration name="Adivinanzas" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="com.udemy.clases.calculos.Adivinanzas" />
+  <component name="RunManager" selected="Application.AdivinaElNumero">
+    <configuration name="AdivinaElNumero" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.udemy.clases.calculos.AdivinaElNumero" />
       <module name="udemy-java" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="com.udemy.clases.ciclos.*" />
+          <option name="PATTERN" value="com.udemy.clases.calculos.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -96,12 +148,12 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="Arreglos" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="com.udemy.clases.arreglos.Arreglos" />
+    <configuration name="CalculosMatematicos" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.udemy.clases.calculos.CalculosMatematicos" />
       <module name="udemy-java" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="com.udemy.clases.arreglos.*" />
+          <option name="PATTERN" value="com.udemy.clases.calculos.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -109,19 +161,12 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="DibujarTriangulo" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="com.udemy.clases.calculos.DibujarTriangulo" />
-      <module name="udemy-java" />
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
-    <configuration name="PalabraBrakeContinue" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="com.udemy.clases.calculos.PalabraBrakeContinue" />
+    <configuration name="Notas" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.udemy.clases.calculos.Notas" />
       <module name="udemy-java" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="com.udemy.clases.ciclos.*" />
+          <option name="PATTERN" value="com.udemy.clases.calculos.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -129,12 +174,25 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="ValidacionPassword" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="com.udemy.clases.calculos.ValidacionPassword" />
+    <configuration name="NumeroMayor" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.udemy.clases.calculos.NumeroMayor" />
       <module name="udemy-java" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="com.udemy.clases.ciclos.*" />
+          <option name="PATTERN" value="com.udemy.clases.calculos.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Pruebas" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.udemy.clases.calculos.Pruebas" />
+      <module name="udemy-java" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.udemy.clases.calculos.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -144,11 +202,11 @@
     </configuration>
     <recent_temporary>
       <list>
-        <item itemvalue="Application.Arreglos" />
-        <item itemvalue="Application.PalabraBrakeContinue" />
-        <item itemvalue="Application.DibujarTriangulo" />
-        <item itemvalue="Application.Adivinanzas" />
-        <item itemvalue="Application.ValidacionPassword" />
+        <item itemvalue="Application.AdivinaElNumero" />
+        <item itemvalue="Application.Notas" />
+        <item itemvalue="Application.Pruebas" />
+        <item itemvalue="Application.CalculosMatematicos" />
+        <item itemvalue="Application.NumeroMayor" />
       </list>
     </recent_temporary>
   </component>
@@ -188,6 +246,17 @@
       <workItem from="1766856756440" duration="2170000" />
       <workItem from="1766867902694" duration="527000" />
       <workItem from="1767316009151" duration="1914000" />
+      <workItem from="1767658878290" duration="4521000" />
+      <workItem from="1768613041644" duration="645000" />
+      <workItem from="1783175943606" duration="978000" />
+      <workItem from="1789829514381" duration="814000" />
+      <workItem from="1796490000779" duration="3753000" />
+      <workItem from="1797107310512" duration="2603000" />
+      <workItem from="1797110858257" duration="119000" />
+      <workItem from="1797110987385" duration="5388000" />
+      <workItem from="1797186038787" duration="3772000" />
+      <workItem from="1797816761527" duration="942000" />
+      <workItem from="1797986955565" duration="6386000" />
     </task>
     <task id="LOCAL-00001" summary="ciclo do-while">
       <option name="closed" value="true" />
@@ -206,6 +275,21 @@
   <component name="VcsManagerConfiguration">
     <MESSAGE value="ciclo do-while" />
     <option name="LAST_COMMIT_MESSAGE" value="ciclo do-while" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/com/udemy/clases/calculos/AdivinaElNumero.java</url>
+          <line>7</line>
+          <option name="timeStamp" value="3" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+  <component name="XSLT-Support.FileAssociations.UIState">
+    <expand />
+    <select />
   </component>
   <component name="github-copilot-workspace">
     <instructionFileLocations>

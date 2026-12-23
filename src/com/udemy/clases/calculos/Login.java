@@ -4,7 +4,6 @@ import java.util.Scanner;
 
 public class Login {
 
-
     public static void main(String[] args) {
         final String USUARIO = "admin";
         final String CONTRASENIA = "123";
